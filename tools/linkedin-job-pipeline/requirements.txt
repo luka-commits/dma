@@ -1,0 +1,4 @@
+apify-client
+playwright
+requests
+python-dotenv

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+*.env
+.DS_Store
+.vercel
+node_modules/
+tools/linkedin-job-pipeline/output/*.json
+tools/linkedin-job-pipeline/output/*.csv
+tools/linkedin-job-pipeline/output/*.md
+tools/linkedin-job-pipeline/output/jobs_*/

@@ -196,7 +196,7 @@ Ordner erst anlegen, wenn erste Bilder generiert sind — nicht vorab (leere Ord
 
 ## Referenzen
 
-- LP-Brand: `/Users/lukaknieling/Desktop/LifeOS/projects/felipe/landing-page-brief.md`
+- LP-Brand: `/Users/lukaknieling/dev/LifeOS/projects/felipe/landing-page-brief.md`
 - LP-Design-System: `~/Desktop/digitale-mitarbeiteragentur-lp/design-system.md`
 - LP-Code: `~/Desktop/digitale-mitarbeiteragentur-lp/index.html` (Section `#build` → `.cap-panel` für Rollen)
 - Dashboard + Open Decisions: `felipe.md`

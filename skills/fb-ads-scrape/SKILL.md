@@ -22,14 +22,14 @@ Tool-set für Track-2/4 Outreach gegen Firmen die aktiv Facebook Ads schalten.
 
 ## Entry Points
 
-**Tool-Verzeichnis:** `~/dev/LifeOS/projects/felipe/tools/facebook-ads-scraper/`
+**Tool-Verzeichnis:** `~/dev/projects/felipe/tools/facebook-ads-scraper/`
 
 ### 1. Scraping (`lead_finder.py`)
 
 Facebook Ads Library → lokale Firmen → FB Page enrich → Website scrape → Haiku-Summary + ad_topic + short_name → enriched leads.
 
 ```bash
-cd ~/dev/LifeOS/projects/felipe/tools/facebook-ads-scraper
+cd ~/dev/projects/felipe/tools/facebook-ads-scraper
 python3 lead_finder.py --keyword "Zahnarzt" --location "München" --country DE --max_ads 100
 ```
 

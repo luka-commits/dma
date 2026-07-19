@@ -97,7 +97,7 @@ Beim Öffnen dieses Ordners:
 
 ## Referenzen
 
-- LifeOS-Root: `~/dev/LifeOS/` — `CLAUDE.md`, `MEMORY.md`
-- Pocket-CEO (Lukas paralleles Projekt): `~/dev/LifeOS/projects/pocket-ceo/` — als Referenz für Agency-Struktur, NICHT als Vorlage 1:1 (anderes Positioning)
+- LifeOS-Root: `~/dev/` — `CLAUDE.md`, `MEMORY.md`
+- Pocket-CEO (Lukas paralleles Projekt): `~/dev/projects/pocket-ceo/` — als Referenz für Agency-Struktur, NICHT als Vorlage 1:1 (anderes Positioning)
 - Agency-LP-Source: `~/Desktop/pocket-ceo/agency-lp/` — Original (nicht ändern)
 - Felipe's Agency-LP-Fork: `~/Desktop/digitale-mitarbeiteragentur-lp/`

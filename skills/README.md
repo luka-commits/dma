@@ -1,6 +1,6 @@
 # DMA · Claude Skills
 
-Kopien der relevanten Claude Skills für das DMA-Projekt. Ursprung: `~/dev/LifeOS/.claude/skills/` (Luka's globaler Skill-Pool). Angepasst auf DMA-Pfade und -Branding.
+Kopien der relevanten Claude Skills für das DMA-Projekt. Ursprung: `~/dev/.claude/skills/` (Luka's globaler Skill-Pool). Angepasst auf DMA-Pfade und -Branding.
 
 ## Enthaltene Skills
 

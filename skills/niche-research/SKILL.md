@@ -30,7 +30,7 @@ Geo values accepted: `australia` (au), `dach` (de/at/ch), `us`, `uk`, `global`. 
 
 ## Output
 
-**One** markdown file: `~/dev/LifeOS/projects/dma/niches/<slug>.md` where `<slug>` = `<niche-kebab>-<geo-code>` (e.g. `recruiting-firms-au.md`).
+**One** markdown file: `~/dev/projects/dma/niches/<slug>.md` where `<slug>` = `<niche-kebab>-<geo-code>` (e.g. `recruiting-firms-au.md`).
 
 Updates `niches.md` index with a one-line link.
 
@@ -57,7 +57,7 @@ Also consult `references/generalist-playbook.md` — covers the 6 niches that "a
 
 Check if the niche file already exists:
 ```bash
-test -f ~/dev/LifeOS/projects/dma/niches/<slug>.md && echo "EXISTS" || echo "NEW"
+test -f ~/dev/projects/dma/niches/<slug>.md && echo "EXISTS" || echo "NEW"
 ```
 
 If EXISTS: ask user — "Brief for <slug> exists. Extend (deeper research on gaps) or Redo (full rerun)?" Wait for answer.
@@ -76,7 +76,7 @@ Narrower niche = better pain points. If user picks broad, proceed but flag in fi
 
 ### Phase 0.5 — Preflight (≤30s)
 
-Run `bash ~/dev/LifeOS/.claude/skills/niche-research/scripts/preflight.sh`. It prints a `TOOL_STATUS` block:
+Run `bash ~/dev/.claude/skills/niche-research/scripts/preflight.sh`. It prints a `TOOL_STATUS` block:
 
 ```
 | Tool       | Status | Note                                  |
@@ -369,14 +369,14 @@ Also re-check `references/generalist-playbook.md`: if the niche matched a genera
 
 1. **Top 5 pain points** (ranked by: urgency signal × fit-with-Pocket-CEO-capabilities × frequency)
 2. **3 offer hooks** mapped to DMA capabilities — use `references/offer-fit.md` to match pain point → capability. Each hook = 1 Pain Point → 1 Specific Automation → 1 Outcome Metric.
-3. **1 Recommended offer** (pick strongest hook) with a concrete demo idea Luka could build in 1 day. **Offer structure is non-negotiable** — read `~/dev/LifeOS/.claude/skills/offer-builder/references/formula.md` and write the recommended offer with all 4 components (quantified outcome + timeframe + risk-reversal + low-friction CTA). If any component is missing or unquantifiable from evidence, mark the offer `DRAFT — missing [component]` rather than shipping a partial offer.
+3. **1 Recommended offer** (pick strongest hook) with a concrete demo idea Luka could build in 1 day. **Offer structure is non-negotiable** — read `~/dev/.claude/skills/offer-builder/references/formula.md` and write the recommended offer with all 4 components (quantified outcome + timeframe + risk-reversal + low-friction CTA). If any component is missing or unquantifiable from evidence, mark the offer `DRAFT — missing [component]` rather than shipping a partial offer.
 4. **Competitor whitespace call-out** — which offer hook is NOT in the crowded-angles list
 
 ### Phase 2.5 — Partial Brief + Approval Gate (HITL, BLOCKING)
 
 **Non-negotiable**: do NOT generate the email sequence on AI assumptions. Luka signs off on Pain + Offer first.
 
-Write the brief file `~/dev/LifeOS/projects/dma/niches/<slug>.md` with **Sections 1–5, 7, 8, 9** filled in (Summary, Pain Points, Tooling Gaps, Competitors + Whitespace, Offer Options, Lead Filter Hints, Sources, Data Gaps).
+Write the brief file `~/dev/projects/dma/niches/<slug>.md` with **Sections 1–5, 7, 8, 9** filled in (Summary, Pain Points, Tooling Gaps, Competitors + Whitespace, Offer Options, Lead Filter Hints, Sources, Data Gaps).
 
 **Section 6** (Cold Email Sequence) is written as a placeholder:
 ```markdown
@@ -581,7 +581,7 @@ Not a ready Apollo URL — just the criteria. Build the query yourself with exis
 - <what a test campaign should watch for>
 ```
 
-Then update `~/dev/LifeOS/projects/dma/niches.md` — add a line under `## Index` (create section if missing):
+Then update `~/dev/projects/dma/niches.md` — add a line under `## Index` (create section if missing):
 
 ```markdown
 - [<Niche Display> (<GEO>)](niches/<slug>.md) — <one-line recommended offer> (<YYYY-MM-DD>)

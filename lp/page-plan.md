@@ -79,7 +79,7 @@ Ein-Satz-Zweck pro Section. Copy-Details → `index.html` (`data-i18n`-Keys).
 
 ## TODOs für Felipe (vor Go-Live)
 
-Quelle-of-Truth: `~/dev/LifeOS/projects/felipe/felipe.md` unter "Open Decisions".
+Quelle-of-Truth: `~/dev/projects/felipe/felipe.md` unter "Open Decisions".
 
 - Brand-Name + Domain (aktuell Arbeitsname "Digitale Mitarbeiteragentur")
 - Logo (Platzhalter: Wordmark)
@@ -99,5 +99,5 @@ Bis alle `TODO-*`-Platzhalter ersetzt sind: **nicht deployen**.
 
 - `index.html` — die echte Copy (DE + EN via `I18N`-JSON)
 - `design-system.md` — Farben, Typo, Komponenten
-- `~/dev/LifeOS/projects/felipe/landing-page-brief.md` — ausführliches Positioning-Dokument (Rollen-Taxonomie, Messaging-Pillars)
-- `~/dev/LifeOS/projects/felipe/felipe.md` — Dashboard, Status, Open Decisions
+- `~/dev/projects/felipe/landing-page-brief.md` — ausführliches Positioning-Dokument (Rollen-Taxonomie, Messaging-Pillars)
+- `~/dev/projects/felipe/felipe.md` — Dashboard, Status, Open Decisions
